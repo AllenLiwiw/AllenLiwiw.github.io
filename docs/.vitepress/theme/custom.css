@@ -1,0 +1,41 @@
+:root {
+  --vp-c-brand-1: #1d4ed8;
+  --vp-c-brand-2: #1e40af;
+  --vp-c-brand-3: #1e3a8a;
+  --vp-c-brand-soft: rgba(29, 78, 216, 0.1);
+}
+
+.dark {
+  --vp-c-brand-1: #60a5fa;
+  --vp-c-brand-2: #3b82f6;
+  --vp-c-brand-3: #2563eb;
+  --vp-c-brand-soft: rgba(96, 165, 250, 0.16);
+}
+
+/* Keep display math horizontally scrollable on narrow viewports */
+mjx-container {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding: 0.15rem 0;
+}
+
+mjx-container[display='true'] {
+  margin: 1rem 0 !important;
+  padding: 0.35rem 0;
+}
+
+/* Slightly cleaner academic reading rhythm in notes */
+.vp-doc h2 {
+  letter-spacing: -0.01em;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+}
+
+/* Hide default footer on custom AcademicHome pages since AcademicHome renders its own */
+.academic-page .VPFooter {
+  display: none;
+}

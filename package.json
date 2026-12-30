@@ -1,0 +1,17 @@
+{
+  "name": "academic-homepage-preview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "markdown-it-mathjax3": "^4.3.2",
+    "mermaid": "^13.0.0",
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.48"
+  }
+}
